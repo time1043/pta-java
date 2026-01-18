@@ -4,7 +4,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        String[] numbers = {
+        String[] triangle = {
                 "1   ",
                 "1   1   ",
                 "1   2   1   ",
@@ -23,7 +23,7 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         for (int i = 0; i < n; i++) {
-            System.out.println(numbers[i]);
+            System.out.println(triangle[i]);
         }
     }
 }
